@@ -7,4 +7,4 @@ Un système de gestion de laboratoire Open Source conçu pour suivre l'informati
 Baobab LIMS 0.9 2017-01-07
 
 # Content
-* installation
+* [Installation](https://github.com/kid-kodi/Baobab-ipci/wiki/installation)
