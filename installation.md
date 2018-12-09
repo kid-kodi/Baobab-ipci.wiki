@@ -16,9 +16,13 @@ Nous décrivons ici comment installer Plone sur un système Linux Ubuntu 16.04. 
 Le framework Plone nécessite l'installation de packages système supplémentaires. Sans ces paquets disponibles dans votre système, Plone ne compilera pas.
 
 `sudo apt-get install build-essential gcc python-dev git-core libffi-dev`
+
 `sudo apt-get install libpcre3 libpcre3-dev autoconf libtool pkg-config`
+
 `sudo apt-get install zlib1g-dev libssl-dev libexpat1-dev libxslt1.1`
+
 `sudo apt-get install gnuplot libcairo2 libpango1.0-0 libgdk-pixbuf2.0-0`
+
 `sudo apt-get install libxml2-dev libxslt1-dev`
 
 ## Télécharger Plone 4.3 Unified Installer
